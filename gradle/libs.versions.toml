@@ -5,7 +5,7 @@ activityKtx = "1.13.0"
 #noinspection AndroidGradlePluginVersion
 agp = "8.13.0"
 
-androidJunit5 = "2.0.1"
+androidJunit5 = "2.0.2"
 annotationJvm = "1.10.0"
 appCompat = "1.8.0"
 coilCompose = "2.7.0"
